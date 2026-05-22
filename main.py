@@ -1,4 +1,6 @@
 import json
+def check_duplicate(author, title):
+    return False
 import os
 from datetime import datetime
 
